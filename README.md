@@ -133,16 +133,6 @@ python -m PyInstaller --clean --noconfirm --onefile --windowed --name RacingLine
 
 The executable is created at `dist/RacingLine.exe`.
 
-## 🧪 Testing
-
-The source includes a built-in self-test for viewport sizing, circuit continuity, acceleration, boost, race completion and rendering in all three graphics modes.
-
-```bash
-python RacingLine.py --self-test
-```
-
-The self-test also saves a preview image alongside the source file.
-
 ## 📊 Project Status
 
 Racing Line v0.1.3 is a playable Phase III arcade prototype with a published Windows executable. It uses software-rendered pseudo-3D graphics and simplified vehicle dynamics, rather than a full 3D simulation. Audio and music playback are not implemented in the current version.
